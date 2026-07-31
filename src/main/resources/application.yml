@@ -1,3 +1,6 @@
+server:
+  port: ${PORT:8080}
+
 spring:
   application:
     name: design-patterns-api
@@ -18,6 +21,15 @@ spring:
       ddl-auto: update
     show-sql: false
     open-in-view: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
 
 delivery:
   shipping:

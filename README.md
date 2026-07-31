@@ -26,7 +26,7 @@ entregue) e é despachado para uma transportadora.
 ## Stack
 
 Java 21 · Spring Boot 4.1 · Spring Data JPA · H2 (in-memory) · Bean Validation · Lombok ·
-JUnit 5 + Mockito + AssertJ
+springdoc-openapi (Swagger UI) · Spring Boot Actuator · Docker · JUnit 5 + Mockito + AssertJ
 
 ## Como rodar
 
@@ -44,6 +44,14 @@ Rodar os testes:
 ```bash
 ./mvnw test
 ```
+
+## Documentação da API (Swagger / OpenAPI)
+
+Com a aplicação rodando:
+
+- Swagger UI: `http://localhost:8080/swagger-ui/index.html`
+- Spec OpenAPI (JSON): `http://localhost:8080/v3/api-docs`
+- Health check: `http://localhost:8080/actuator/health`
 
 ## Roteiro de uso (curl)
 
